@@ -4,7 +4,7 @@ import { ImageResponse } from "next/og";
 // Same voice as the site: plain paper, a serif headline, one highlighted line, a note in ballpoint.
 export const OG_SIZE = { width: 1200, height: 630 };
 export const OG_ALT =
-  "Roger Demello - software engineer, AI/ML, based in India. Can start immediately, in any timezone.";
+  "Roger Demello - AI engineer and software engineer. RAG, LLM agents and backend services.";
 
 const PAPER = "#FAF9F6";
 const INK = "#1C1B19";
@@ -65,16 +65,16 @@ export async function renderOgImage() {
         <div style={{ display: "flex", flexDirection: "column" }}>
           <div style={{ display: "flex", fontSize: 150, lineHeight: 1, letterSpacing: -5, whiteSpace: "nowrap" }}>Hi, I&apos;m Roger.</div>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", marginTop: 26, fontSize: 40, lineHeight: 1.3, whiteSpace: "nowrap" }}>
-            <span>Software engineer, AI/ML. I&nbsp;</span>
-            <span style={{ background: MARK, padding: "0 10px", borderRadius: 4 }}>can start immediately</span>
+            <span>AI engineer. I build&nbsp;</span>
+            <span style={{ background: MARK, padding: "0 10px", borderRadius: 4 }}>RAG apps and agents</span>
             <span>.</span>
           </div>
         </div>
 
         <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "space-between" }}>
-          <div style={{ display: "flex", fontSize: 30, color: SOFT }}>rogerdemello.tech</div>
+          <div style={{ display: "flex", fontSize: 30, color: SOFT }}>rogerdemello.vercel.app</div>
           <div style={{ display: "flex", fontFamily: "Note", fontSize: 44, color: PEN, transform: "rotate(-3deg)" }}>
-            start date: whenever you need
+            production AI, end to end
           </div>
         </div>
       </div>

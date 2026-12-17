@@ -2,7 +2,7 @@
 
 A personal portfolio built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**. Written like a letter, not a dashboard: plain paper, black ink, first-person prose, a blue-ballpoint margin note or two, and real screenshots of the projects. No gradients, no glass, no glow.
 
-**Live:** [rogerdemello.tech](https://rogerdemello.tech/)
+**Live:** [rogerdemello.vercel.app](https://rogerdemello.tech/)
 
 ---
 
